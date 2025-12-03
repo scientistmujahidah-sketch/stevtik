@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Budaya & Pendidikan Tiongkok </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Lampion Container (hanya di awal) -->
+    <div class="lampion-container">
+        <div class="lampion lampion1"></div>
+        <div class="lampion lampion2"></div>
+        <div class="lampion lampion3"></div>
+        <div class="lampion lampion4"></div>
+        <div class="lampion lampion5"></div>
+    </div>
+
+    <!-- Sidebar Menu -->
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" class="close-btn" onclick="toggleSidebar()">&times;</a>
+        <a href="#" onclick="showPage('home')">Halaman Utama</a>
+        <a href="#" onclick="showPage('about')">Tentang</a>
+        <a href="#" onclick="showPage('galeri')">Galeri & Kontak</a>
+    </div>
+
+    <!-- Top Menu -->
+    <div class="top-menu">
+        <a href="#" onclick="showPage('culture')">Budaya</a>
+        <a href="#" onclick="showPage('education')">Pendidikan & Teknologi</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <button class="open-btn" onclick="toggleSidebar()">☰</button>
+        
+        <!-- Home Page -->
+        <div id="home" class="page active-page">
+            <div class="hero">
+                <h1>Selamat Datang di Website Saya</h1>
+                <p>Jelajahi kekayaan budaya Tiongkok dan perkembangan pendidikan teknologi</p>
+                <a href="#" class="btn" onclick="showPage('culture')">Jelajahi Budaya</a>
+                <a href="#" class="btn" onclick="showPage('education')">Lihat Pendidikan & Teknologi</a>
+            </div>
+
+            <section class="content">
+                <h2>Halaman Utama</h2>
+                <p>Ini adalah halaman utama website saya. Gunakan menu di atas untuk menjelajahi bagian Budaya, Pendidikan & Teknologi, atau klik tombol di kiri atas untuk mengakses menu lainnya.</p>
+                
+                <div class="featured">
+                    <div class="featured-item">
+                        <h3>Budaya Tiongkok</h3>
+                        <p>Jelajahi kekayaan tradisi dan budaya Tiongkok yang beragam dari berbagai daerah.</p>
+                        <img src="https://i.pinimg.com/1200x/1a/18/42/1a1842b5741872e197abe870bc13baeb.jpg" alt="Budaya Tiongkok" class="content-img">
+                        <a href="#" class="btn" onclick="showPage('culture')">Lihat Budaya</a>
+                    </div>
+                    <div class="featured-item">
+                        <h3>Pendidikan & Teknologi</h3>
+                        <p>Temukan informasi terbaru tentang perkembangan pendidikan dan teknologi di Tiongkok.</p>
+                        <img src="https://i.pinimg.com/736x/7e/9e/f9/7e9ef996dc103930038d55c7c797e20d.jpg" alt="Pendidikan Teknologi" class="content-img">
+                        <a href="#" class="btn" onclick="showPage('education')">Lihat Pendidikan & Teknologi</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- About Page -->
+        <div id="about" class="page">
+            <header>
+                <h1>Tentang Saya</h1>
+                <p>Mengenal lebih dekat website dan tujuan saya</p>
+            </header>
+
+            <section class="content">
+                <h2>Profil Saya</h2>
+                <div class="profile-box">
+                    <img src="https://i.pinimg.com/736x/d0/1d/0b/d01d0b3b5542e393873bd620b95f4b5b.jpg" alt="Foto Saya" class="profile-avatar">
+                    <div class="profile-details">
+                        <p><strong>Nama:</strong> Stevia Mujahidah Scientist</p>
+                        <p><strong>Kelas:</strong> 12C Saintek</p>
+                        <p><strong>Asal Sekolah:</strong> SMAIT YAPIDH</p>
+                        <p><strong>Hobi:</strong> Menonton drama, membaca kasus-kasus ilmiah dan belajar bahasa dan budaya</p>
+                        <p><strong>Cita-cita:</strong> STEM Researcher</p>
+                    </div>
+                </div>
+
+                <h4>大家好! Website ini aku buat untuk mengenalkan teman-teman semua tentang budaya,pendidikan dan teknologi di Tiongkok,
+                aku berharap dengan adanya website ini bisa menambah wawasan teman-teman semua dalam mengenal budaya dan pendidikan.
+                oh ya! disini aku juga bakal bagi-bagi info tentang beasiswa-beasiswa di Tiongkok loh! jadi jangan sampe ketinggalan yaa!</h4><br>
+
+                <h3>Visi</h3>
+                <p>Menjadi platform terdepan dalam memperkenalkan kekayaan budaya Tiongkok dan 
+                inovasi pendidikan teknologi kepada masyarakat luas.</p><br>
+                <h3>Misi</h3>
+                <ul>
+                    <li>Mengenalkan budaya dan tradisi masyarakat Tiongkok</li>
+                    <li>Mengembangkan sistem pendidikan yang berkualitas</li>
+                    <li>Memperlihatkan berbagai inovasi dalam bidang pendidikan dan teknologi</li>
+                    <li>Membangun jaringan kolaborasi dengan berbagai pihak</li>
+                </ul>
+            </section>
+        </div>
+        
+        <!-- Gallery Page -->
+        <div id="galeri" class="page">
+            <header>
+                <h1>Galeri</h1>
+                <p>Lihat koleksi foto budaya dan tradisi Tiongkok</p>
+            </header>
+
+            <section class="content">
+                <div class="tab-container">
+                    <button class="tab-button active" onclick="openTab(event, 'galeri-kontak')">Kontak</button>
+                    <button class="tab-button" onclick="openTab(event, 'galeri-gallery')">Galeri</button>
+                </div>
+
+                <div id="galeri-kontak" class="tab-content active">
+                    <h2>Hubungi Saya</h2>
+                    <form class="contact-form" id="contactForm2">
+                        <div class="form-group">
+                            <label for="nama2">Nama:</label>
+                            <input type="text" id="nama2" name="nama2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email2">Email:</label>
+                            <input type="email" id="email2" name="email2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subjek2">Subjek:</label>
+                            <input type="text" id="subjek2" name="subjek2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan2">Pesan:</label>
+                            <textarea id="pesan2" name="pesan2" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Kirim Pesan</button>
+                    </form>
+                    
+                    <div class="contact-info">
+                        <h3>Informasi Kontak</h3>
+                        <p><strong>Telepon:</strong> (021) 1234-5678</p>
+                        <p><strong>Instagram:</strong> @stviams_</p>
+                        <p><strong>Email:</strong> steviasaintek@gmail.com</p>
+                    </div>
+                </div>
+
+                <div id="galeri-gallery" class="tab-content">
+                    <h2>Galeri Foto</h2>
+                    <p>Berikut adalah gambar berbagai Budaya dan tradisi di Tiongkok:</p>
+                    <div class="gallery">
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/1200x/16/f3/35/16f33548d857a20df70061b2c19ae909.jpg" alt="Pakaian Tradisional Hanfu" class="gallery-img">
+                            <p>Pakaian Tradisional Hanfu</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/736x/39/5f/4d/395f4dbc302be1eeae631a62f55d8d5f.jpg" alt="Layang-Layang China " class="gallery-img">
+                            <p>Pertunjukkan Layang-Layang China</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/736x/66/4e/cc/664ecce694b7e8ae0e9fb37a2578c795.jpg" alt="Pameran Teknologi" class="gallery-img">
+                            <p>Pameran Teknologi Tinggi Tiongkok</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/736x/0b/dd/65/0bdd6515ec048b37095bed855ab3c12d.jpg" alt="Pameran Seni" class="gallery-img">
+                            <p>Pameran Karya Seniman Tiongkok</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/1200x/e2/e1/69/e2e169300c6e1660d27f5aa131c0b5f0.jpg" alt="Seni Bela Diri" class="gallery-img">
+                            <p>Seni Bela Diri</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/1200x/a9/e7/3e/a9e73ea8e99d6a8ed29c38488d801823.jpg" alt="Festival Imlek" class="gallery-img">
+                            <p>Festival Imlek</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Culture Page -->
+        <div id="culture" class="page">
+            <header>
+                <h1>Budaya Tiongkok</h1>
+                <p>Mengenal kekayaan tradisi dan budaya Tiongkok</p>
+            </header>
+
+            <section class="content">
+                <div class="tab-container">
+                    <button class="tab-button active" onclick="openTab(event, 'tradisi')">Tradisi</button>
+                    <button class="tab-button" onclick="openTab(event, 'makanan-minuman')">Makanan dan Minuman Tradisional</button>
+                    <button class="tab-button" onclick="openTab(event, 'bahasa')">Bahasa</button>
+                    <button class="tab-button" onclick="openTab(event, 'arsitektur')">Arsitektur Tradisonal</button>
+                    <button class="tab-button" onclick="openTab(event, 'seni-bela-diri')">Seni Bela Diri</button>
+                    <button class="tab-button" onclick="openTab(event, 'tempat-wisata')">Tempat Wisata</button>
+                </div>
+
+                <div id="tradisi" class="tab-content active">
+                    <h2>Tradisi Tiongkok</h2>
+                    <p>Tiongkok memiliki tradisi yang beragam dari berbagai daerah. 
+                    Berikut beberapa tradisi unik dari berbagai wilayah:</p>
+                    
+                    <div class="tradition-item">
+                        <h3>Opera Sichuan (变脸)</h3>
+                        <img src="images/Opera-Sichuan.jpg" alt="Opera Sichuan(变脸)" class="content-img">
+                        <p>Bian Lian (Biàn Liǎn, Hanzi Sederhana: 变脸) adalah seni mengubah wajah. Para penampil mengenakan kostum yang cerah dan dramatis, 
+                        termasuk topeng-topeng berwarna cerah dan bergerak mengikuti alunan musik berirama yang cepat. Saat mereka bergerak, 
+                        wajah para penampil berubah dengan kecepatan yang hampir seketika, berpindah dari satu topeng ke topeng berikutnya.
+                        Seni Bian Lian berasal dari Sichuan, Tiongkok Barat, dan merupakan salah satu subgenre opera Sichuan yang paling terkenal. 
+                        Perubahan wajah dilakukan selama pertunjukan karena berbagai alasan, terkadang untuk menunjukkan perubahan emosi tokoh seperti 
+                        takut, marah, cinta, dll.Terkadang perubahan wajah juga menunjukkan konteks—opera Sichuan memiliki set dan properti yang minim, 
+                        sehingga konteks ditentukan melalui tindakan dan penampilan tokoh. </p>
+                    </div>
+                    
+                    <div class="tradition-item">
+                        <h3>Festival Peh Cun / Duan Wu Jie (端午節)</h3>                   
+                        <img src="images/Festival-Peh-Cun.jpg" alt="Festival Peh Cun" class="content-img">
+                        <p>Duan Wu Jie (端午節), di Indonesia lebih dikenal dengan sebutan Festival Peh Cun, 
+                        adalah salah satu festival penting dalam kebudayaan dan sejarah Tiongkok. Peh Cun berasal dari dialek Hokkian untuk kata Pachuan (扒船),
+                        Bahasa Indonesia: mendayung perahu. Festival ini dirayakan setiap tahunnya pada tanggal 5 bulan 5 penanggalan Imlek dan telah berumur 
+                        lebih 2300 tahun dihitung dari masa akhir Dinasti Zhou. Acara dalam perayaan festival ini yang biasa kita ketahui adalah makan bakcang (肉粽) 
+                        dan perlombaan dayung perahu naga. Karena dirayakan secara luas, maka bentuk kegiatan juga berbeda di satu daerah dengan daerah lainnya.</p>
+                    </div>
+                    
+                    <div class="tradition-item">
+                        <h3>Festival Pertengahan Musim Gugur(中秋节)</h3>
+                        <img src="images/Festival-Pertengahan-Musim-Gugur.jpg" alt="Festival Pertengahan Musim Gugur" class="content-img">
+                        <p>Festival Pertengahan Musim Gugur merupakan festival panen yang dirayakan dalam kebudayaan Tionghoa. 
+                        Festival ini dirayakan pada hari ke-15 bulan ke-8 kalender Imlek dengan bulan purnama pada malam hari,
+                        bertepatan dengan pertengahan bulan September hingga awal bulan Oktober dalam kalender Gregorian.</p>
+                    </div>
+                    <div class="tradition-item">
+                        <h3>Festival Imlek atau Musim Semi</h3>
+                        <img src="images/Festival-Imlek.jpg" alt="Festival Pertengahan Musim Gugur" class="content-img">
+                        <p>Festival Musim Semi, juga dikenal sebagai Tahun Baru Imlek atau Tahun Baru Imlek, 
+                        jatuh pada hari pertama bulan pertama kalender lunar.Festival musim semi membawa makna budaya yang penting, 
+                        yaitu reuni bahagia dan keberuntungan, serta menyampaikan harapan terbaik bagi seluruh keluarga dan bangsa.
+                        <p>Festival musim semi mencakup berbagai macam tradisi dan perayaan. Yang terpenting adalah Bannianhuo, 
+                        yaitu pembelian khusus untuk Festival Musim Semi. Orang-orang akan memasang syair Festival Musim Semi dan 
+                        gambar Tahun Baru berupa aksara Tionghoa terbalik "福" (Fú) di pintu atau menggunting kertas yang indah 
+                        di jendela pada hari Festival Musim Semi. Pada hari pertama Tahun Baru Imlek, warga Tionghoa akan mengenakan pakaian baru. 
+                        Pada malam hari, langit di atas kota-kota Tiongkok akan dipenuhi kembang api yang spektakuler, dan petasan akan terdengar silih berganti.</p>
+                    </div>
+                </div>
+
+                <div id="makanan-minuman" class="tab-content">
+                    <h2>Makanan dan Minuman Tradisional</h2>
+                    <p>Sejarah kuliner Tiongkok sama panjangnya dengan sejarah Tiongkok. Dalam perkembangannya yang panjang, 
+                    banyak hidangan lezat terus bermunculan dan masih dinikmati hingga saat ini. Beberapa di antaranya merupakan 
+                    hidangan festival yang lebih sering disantap pada festival khusus, sementara beberapa lainnya merupakan hidangan umum dalam kehidupan sehari-hari.</p>
+                    
+                    <div class="tradition-item">
+                        <h3>Pangsit (饺子)</h3>
+                        <img src="images/Pangsit.jpg" alt="Pangsit Tiongkok" class="content-img">
+                        <p>Pangsit adalah hidangan tradisional Tiongkok yang terbuat dari adonan tepung yang diisi dengan daging cincang, sayuran, atau bahan lainnya. Pangsit biasanya direbus, dikukus, atau digoreng, dan sering disajikan selama Festival Musim Semi sebagai simbol keberuntungan dan kebahagiaan. Bentuk pangsit yang kecil dan menggunung menyerupai ingot emas tradisional Tiongkok, sehingga melambangkan kemakmuran.</p>
+                    </div>
+                    
+                    <div class="tradition-item">
+                        <h3>Mie China (面条)</h3>
+                        <img src="images/mie.jpg" alt="Mie China" class="content-img">
+                        <p>Mie China adalah salah satu makanan pokok dalam kuliner Tiongkok yang memiliki berbagai variasi dan cara penyajian. Mie ini sering kali disajikan dalam sup, digoreng, atau sebagai bagian dari hidangan lainnya. Mie panjang juga melambangkan umur panjang dalam budaya Tiongkok, sehingga sering disajikan pada perayaan usia panjang dan acara istimewa keluarga.</p>
+                    </div>
+                    
+                    <div class="tradition-item">
+                        <h3>Teh Tradisional (茶)</h3>
+                        <img src="images/teh.jpg" alt="Teh Tiongkok" class="content-img">
+                        <p>Teh tradisional Tiongkok memiliki sejarah ribuan tahun dan dianggap sebagai minuman penyembuh. Terdapat berbagai jenis teh seperti teh hijau, teh hitam, teh oolong, dan teh putih, masing-masing dengan rasa dan manfaat kesehatan yang unik. Minum teh adalah bagian penting dari budaya sosial dan spiritual Tiongkok.</p>
+                    </div>
+                </div>
+
+                <div id="bahasa" class="tab-content">
+                    <h2>Bahasa</h2>
+                    <p>Bahasa di Tiongkok memiliki kompleksitas yang besar: bahasa resmi (Mandarin), beragam dialek regional, dan sistem tulisan Hanzi. Berikut beberapa poin penting dan contoh penggunaan bahasa dalam budaya sehari-hari.</p>
+                    
+                    <div class="tradition-item">
+                        <h3>Bahasa Mandarin (普通话)</h3>
+                        <img src="images/mandarin.jpg" alt="Bahasa Mandarin" class="content-img">
+                        <p>Bahasa Mandarin adalah bahasa resmi Tiongkok yang diajarkan di seluruh sekolah dan digunakan dalam media nasional serta komunikasi pemerintah. Mandarin memiliki empat nada pengucapan yang menentukan makna kata. Bahasa ini menggunakan sistem tulisan Hanzi yang terdiri dari ribuan karakter, masing-masing dengan makna tersendiri.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Dialek Regional (方言)</h3>
+                        <img src="images/dialek.jpg" alt="Dialek Tiongkok" class="content-img">
+                        <p>Tiongkok memiliki banyak dialek regional seperti Cantonese (Yue), Hokkien (Min), dan Hakka yang berbeda signifikan dari Mandarin. Setiap dialek memiliki pengucapan, tata bahasa, dan kosa kata unik yang mencerminkan budaya lokal. Dialek-dialek ini masih digunakan dalam komunitas lokal dan warisan budaya regional yang kaya.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Tulisan Hanzi (汉字)</h3>
+                        <img src="images/hanzi.jpg" alt="Tulisan Hanzi" class="content-img">
+                        <p>Hanzi adalah sistem tulisan logografik yang telah digunakan selama lebih dari 3000 tahun dalam budaya Tiongkok. Setiap karakter Hanzi mewakili satu suku kata dan seringkali mengandung makna filosofis yang mendalam. Sistem tulisan ini bukan hanya digunakan di Tiongkok, tetapi juga mempengaruhi sistem penulisan Jepang, Korea, dan Vietnam secara historis.</p>
+                    </div>
+                </div>
+
+                <div id="arsitektur" class="tab-content">
+                    <h2>Arsitektur Tradisional</h2>
+                    <p>Arsitektur Tiongkok tradisional mencerminkan filosofi keseimbangan (yin-yang), harmoni dengan alam, dan struktur sosial keluarga. Berikut beberapa gaya arsitektur terkenal yang menunjukkan keragaman dan keunikan desain Tiongkok di berbagai daerah.</p>
+
+                    <div class="tradition-item">
+                        <h3>Siheyuan (四合院)</h3>
+                        <img src="images/siheyuan.jpg" alt="Siheyuan" class="content-img">
+                        <p>Siheyuan adalah rumah berhalaman tradisional yang umum di utara Tiongkok, terutama di Beijing dan Xi'an. Struktur simetris dengan empat sisi bangunan mengelilingi halaman pusat mencerminkan filosofi keseimbangan dan privasi keluarga. Desain ini memaksimalkan cahaya matahari dan ventilasi alami, serta menciptakan ruang kehidupan yang intim dan tertutup dari dunia luar.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Tulou (土楼)</h3>
+                        <img src="images/tulou.jpg" alt="Tulou Fujian" class="content-img">
+                        <p>Tulou adalah bangunan bulat atau persegi panjang megah yang ditemukan di provinsi Fujian dan Guangdong, yang berfungsi sebagai benteng dan rumah komunal. Struktur ini dibangun dari tanah, batu, dan kayu dengan dinding yang sangat tebal untuk pertahanan dan isolasi termal. Tulou melambangkan semangat gotong-royong dan kehidupan komunal yang kuat dalam budaya Tiongkok selatan.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Yaodong (窑洞)</h3>
+                        <img src="images/yaodong.jpg" alt="Yaodong" class="content-img">
+                        <p>Yaodong adalah ruang hunian yang digali langsung dari tebing kuning di dataran tinggi Loess, terutama di daerah Shaanxi dan Shanxi. Arsitektur ini menunjukkan adaptasi cerdas terhadap iklim ekstrem dan sumber daya alam yang terbatas. Yaodong dikenal karena kemampuannya mempertahankan suhu internal yang stabil dan efisiensi energi, menjadi solusi hunian berkelanjutan sejak berabad-abad yang lalu.</p>
+                    </div>
+                </div>
+
+                <div id="seni-bela-diri" class="tab-content">
+                    <h2>Seni Bela Diri</h2>
+                    <p>Seni bela diri Tiongkok memiliki tradisi ribuan tahun yang menggabungkan teknik fisik, filosofi spiritual, dan pengembangan diri. Seni-seni ini didasarkan pada prinsip keseimbangan energi (qi) dan harmoni antara tubuh dan pikiran. Berikut beberapa aliran terkenal yang masih dipraktikkan dan dihormati hingga hari ini.</p>
+
+                    <div class="tradition-item">
+                        <h3>Kung Fu (功夫)</h3>
+                        <img src="images/kungfu.jpg" alt="Kung Fu" class="content-img">
+                        <p>Kung Fu mencakup berbagai aliran seperti Shaolin Kung Fu, Wing Chun, dan Mantis Style yang masing-masing memiliki teknik dan filosofi unik. Aliran-aliran ini menggabungkan gerakan eksplosif, pertahanan, dan strategi pertarungan dengan pendisiplinan mental dan moral. Shaolin Kung Fu, yang berasal dari biara Shaolin, dianggap sebagai salah satu aliran Kung Fu paling terkenal dan berpengaruh di dunia.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Tai Chi (太极拳)</h3>
+                        <img src="images/taichi.jpg" alt="Tai Chi" class="content-img">
+                        <p>Tai Chi adalah seni bela diri internal yang lebih fokus pada gerakan lambat, mengalir, dan meditasi sambil bergerak. Praktik ini menekankan keseimbangan, kontrol pernapasan, dan sirkulasi energi internal (qi) untuk kesehatan fisik dan mental. Tai Chi sering dipraktikkan oleh segala usia di taman-taman di Tiongkok, terutama di pagi hari, dan diakui secara internasional untuk manfaat kesehatannya.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Wushu (武术)</h3>
+                        <img src="images/wushu.jpg" alt="Wushu" class="content-img">
+                        <p>Wushu adalah istilah umum yang mencakup semua seni bela diri Tiongkok dan berarti "seni pertarungan" atau "keahlian militer". Wushu modern telah berkembang menjadi olahraga yang diakui secara internasional dengan standar kompetisi dan bentuk-bentuk artistik yang menakjubkan. Kombinasi kecepatan, kekuatan, dan keindahan gerakan dalam Wushu membuat seni ini populer di seluruh dunia dan bahkan ditampilkan dalam upacara pembukaan Olimpiade.</p>
+                    </div>
+                </div>
+
+                <div id="tempat-wisata" class="tab-content">
+                    <h2>Tempat Wisata</h2>
+                    <p>Tiongkok memiliki berbagai destinasi wisata yang menakjubkan, menggabungkan sejarah kuno, arsitektur spektakuler, dan keindahan alam. Situs-situs ini tidak hanya menarik jutaan pengunjung setiap tahunnya tetapi juga menjadi warisan budaya dunia yang dilindungi UNESCO. Berikut beberapa destinasi paling terkenal yang mencerminkan kekayaan budaya Tiongkok.</p>
+
+                    <div class="tradition-item">
+                        <h3>Tembok Besar (长城)</h3>
+                        <img src="images/greatwall.jpg" alt="Tembok Besar Tiongkok" class="content-img">
+                        <p>Tembok Besar adalah salah satu keajaiban dunia dan simbol paling ikonik dari Tiongkok, memanjang lebih dari 21.000 kilometer. Dibangun selama berabad-abad untuk pertahanan terhadap serangan dari utara, tembok ini menampilkan arsitektur defensif yang canggih dan menggabungkan keindahan alam dengan ketangguhan manusia. Pengunjung dapat berjalan di atas tembok, menikmati pemandangan pegunungan yang spektakuler, dan merasakan kebesaran sejarah Tiongkok.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Kota Terlarang (故宫)</h3>
+                        <img src="images/forbiddencity.jpg" alt="Kota Terlarang Beijing" class="content-img">
+                        <p>Kota Terlarang adalah istana kerajaan terbesar di dunia yang terletak di pusat Beijing, telah menjadi pusat kekuasaan Tiongkok selama hampir 500 tahun. Kompleks istana ini menampilkan lebih dari 8.000 ruangan dengan arsitektur tradisional Tiongkok yang indah, termasuk taman yang terawat, halaman megah, dan koleksi artefak imperial yang luar biasa. UNESCO menetapkan Kota Terlarang sebagai Situs Warisan Dunia pada tahun 1987.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Tentara Terakota (兵马俑)</h3>
+                        <img src="images/terracottaarmy.jpg" alt="Tentara Terakota Xi'an" class="content-img">
+                        <p>Tentara Terakota adalah koleksi patung-patung berskalabesar yang ditemukan di makam Kaisar Qin Shi Huang di Xi'an, berisi lebih dari 8.000 figur tentara. Setiap patung dibuat dengan detail yang luar biasa menakjubkan, termasuk wajah unik, senjata asli, dan kostum militer yang berbeda. Penemuan ini pada tahun 1974 dianggap sebagai salah satu penemuan arkeologi paling signifikan abad ke-20 dan memberikan wawasan mendalam tentang kehidupan, seni, dan teknologi Dinasti Qin.</p>
+                    </div>
+
+                    <div class="tradition-item">
+                        <h3>Taman Hutan Nasional Zhangjiajie (张家界国家森林公园)</h3>
+                        <img src="images/zhangjiajie.jpg" alt="Taman Hutan Nasional Zhangjiajie" class="content-img">
+                        <p>Taman hutan ini adalah salah satu destinasi paling terkenal di Provinsi Hunan dan sering disebut sebagai tanah fantasi di dunia nyata. Dengan pilar-pilar batu pasir kuarsa yang menjulang ratusan meter ke langit, ditambah aliran sungai jernih, hutan lebat, serta panorama yang berubah tiap musim, Zhangjiajie menjadi magnet wisatawan dari berbagai penjuru dunia.  
+                        Kalau kamu sedang merencanakan tour ke China dan suka kombinasi petualangan alam, fotografi, serta suasana bak dunia film, destinasi ini wajib banget kamu masukkan ke dalam bucket list perjalananmu.  
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Education & Technology Page -->
+        <div id="education" class="page">
+            <header>
+                <h1>Pendidikan & Teknologi</h1>
+                <p>Perkembangan pendidikan dan inovasi teknologi di Tiongkok</p>
+            </header>
+
+            <section class="content">
+                <div class="tab-container">
+                    <button class="tab-button active" onclick="openTab(event, 'pendidikan')">Pendidikan</button>
+                    <button class="tab-button" onclick="openTab(event, 'teknologi-tab')">Teknologi</button>
+                    <button class="tab-button" onclick="openTab(event, 'universitas')">Universitas</button>
+                    <button class="tab-button" onclick="openTab(event, 'beasiswa')">Beasiswa</button>
+                </div>
+
+                <div id="pendidikan" class="tab-content active">
+                    <h2>Pendidikan di Tiongkok</h2>
+                    <p>Pendidikan merupakan kunci kemajuan bangsa. Berikut perkembangan dan inovasi dalam dunia pendidikan Tiongkok:</p>
+                    
+                    <div class="education-item">
+                        <h3>Sistem Pendidikan Tiongkok</h3>
+                        <img src="images/sekolah.jpg" alt="Sistem Pendidikan Tiongkok" class="content-img">
+                        <p>Sistem pendidikan di Tiongkok sangat disiplin dan terstruktur, dimulai dengan pendidikan wajib 9 tahun (sekolah dasar 6 tahun dan sekolah menengah pertama 3 tahun), dilanjutkan dengan pendidikan menengah atas, dan diakhiri dengan pendidikan tinggi. Sistem ini menekankan pada standar akademik tinggi dan etos kerja, dengan ujian masuk universitas yang sangat kompetitif bernama Gaokao.</p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>Kurikulum di Tiongkok</h3>
+                        <img src="images/kurikulum.jpg" alt="Kurikulum Tiongkok" class="content-img">
+                        <p>Tiongkok memiliki kurikulum nasional yang disebut Kurikulum Pendidikan Tiongkok, yang menekankan STEM dan pendidikan moral. Untuk ujian masuk universitas, terdapat ujian nasional yang sangat penting yang disebut Gaokao. Selain kurikulum nasional, beberapa sekolah di Tiongkok juga menawarkan kurikulum internasional seperti Program Diploma IB untuk siswa yang ingin melanjutkan studi ke luar negeri. </p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>Gaokao(高考)</h3>
+                        <img src="images/Gaokao.jpg" alt="Gaokao" class="content-img">
+                        <p>Gaokao adalah Ujian Masuk Perguruan Tinggi Nasional Tiongkok, sebuah ujian tahunan yang sangat kompetitif dan dianggap sebagai ujian terberat di dunia. Ujian ini menentukan kelayakan siswa untuk masuk universitas, dan nilainya sangat memengaruhi masa depan mereka, termasuk pilihan universitas dan karier. Ujian ini berlangsung sekitar 9 hingga 10 jam selama beberapa hari di bulan Juni. </p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>Sistem Universitas di Tiongkok</h3>
+                        <img src="images/Universitas Tiongkok.jpg" alt="Sistem Universitas di Tiongkok" class="content-img">
+                        <p>Sistem pendidikan tinggi di China terkenal dengan universitas-universitas bergengsi, 
+                        yang dikelompokkan ke dalam tiga kategori utama: C9, 985, dan 211. </p><br>
+
+                    <ul>
+                    <li><b>Project 211 Universitas di China</b></li>
+                    <p>Proyek 211 diluncurkan pada tahun 1995. Proyek ini mencakup lebih dari 100 universitas yang menerima dana pemerintah, yang bertujuan untuk meningkatkan standar pendidikan dan penelitian mereka. Oleh karena itu, inisiatif ini memainkan peran penting dalam meningkatkan kualitas pendidikan tinggi secara keseluruhan di negara ini.</p>
+                    <li><b>Project 985 Universitas di China</b></li>
+                    <p>Proyek 985 dimulai pada tahun 1998 dan berfokus pada 39 universitas. Tujuannya adalah untuk membantu sekolah-sekolah ini bersaing di tingkat global dengan memberikan dukungan ekstra.
+                     Awalnya, 9 universitas dipilih untuk Proyek 985, dan kemudian berkembang menjadi 39. Meskipun semua universitas dari Proyek 985 dipilih dari kumpulan 211 sekolah Proyek, tidak semua 211 universitas menjadi 985 institusi.</p>
+                    <li><b>Liga C9</b></li>
+                    <p>Liga C9 sering disebut sebagai Ivy League versi China. Dibentuk pada tahun 2009, liga ini beranggotakan sembilan universitas terbaik dari 985 Project.
+                    Sekolah-sekolah ini terkenal dengan penelitian dan reputasi internasionalnya. Selain itu, universitas C9 memimpin dalam bidang-bidang seperti sains dan teknik dan juga sangat populer di kalangan mahasiswa internasional.</p>
+
+                    </div>
+                    
+                </div>
+
+                <div id="teknologi-tab" class="tab-content">
+                    <h2>Perkembangan Teknologi</h2>
+                    <p>Teknologi berkembang pesat di Tiongkok, membawa perubahan dalam berbagai aspek kehidupan.</p>
+                    
+                    <div class="tech-item">
+                        <h3>Smart Cities</h3>
+                        <img src="images/smart-cities.jpg" alt="Smart Cities Tiongkok" class="content-img">
+                        <p>Tiongkok adalah pemimpin global dalam pembangunan smart city, dengan lebih dari 500 kota berpartisipasi dalam program ini dan mengintegrasikan teknologi canggih untuk mengatasi tantangan urbanisasi seperti kemacetan, polusi, dan kebutuhan energi. Inisiatif ini mencakup penggunaan IoT, AI, dan jaringan 5G untuk manajemen transportasi, keamanan, layanan publik, dan pengelolaan sumber daya yang lebih efisien. Selain itu, Tiongkok juga berupaya menyeimbangkan inovasi teknologi dengan pelestarian budaya dengan mendigitalisasi warisan, membuat pengalaman budaya menjadi interaktif melalui VR/AR, serta merancang kota yang memadukan arsitektur tradisional dan modern.</p>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <h3>Jaringan 5G</h3>
+                        <img src="images/Jar5G.jpg" alt="Jaringan 5G" class="content-img">
+                        <p>Jaringan 5G Tiongkok adalah yang terbesar di dunia, mencakup lebih dari 90% desa dan semua kota besar dan kecil, dengan sekitar 4,7 juta stasiun pangkalan pada akhir September 2025. Jaringan ini meluas ke berbagai sektor industri dan memiliki lebih dari 1,1 miliar pengguna. Tiongkok juga memimpin dalam penerapan teknologi canggih seperti 5G-A, yang digunakan untuk penginderaan AI dan infrastruktur pintar di 300 kota.</p>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <h3>Teknologi Pendidikan</h3>
+                        <img src="images/edtech.jpg" alt="Teknologi Pendidikan" class="content-img">
+                        <p>Teknologi pendidikan Tiongkok sangat maju, terbukti dengan pesatnya pengembangan dan adopsi EdTech (teknologi pendidikan) yang mencakup platform pembelajaran daring, perangkat interaktif, dan penggunaan AI yang meluas di sekolah. Tiongkok berfokus pada integrasi AI sejak dini untuk menciptakan generasi yang peka terhadap teknologi dan telah memenangkan penghargaan internasional untuk platform pendidikannya yang inovatif seperti Platform Pendidikan Cerdas Tiongkok.</p>
+                    </div>
+                </div>
+
+                <!-- Teknologi tab-content moved to standalone page to restore separate Teknologi page -->
+
+                <!-- Universitas (duplikat struktur Pendidikan) -->
+                <div id="universitas" class="tab-content">
+                    <h2>Universitas di Tiongkok</h2>
+                    <p>Universitas 211, 985, dan C9 memainkan peran penting dalam rencana China untuk meningkatkan posisi globalnya di bidang pendidikan.
+                    Mereka mendapatkan dana tambahan dari pemerintah, sehingga memungkinkan mereka untuk menarik staf pengajar terbaik, berinvestasi dalam penelitian, dan membangun kemitraan dengan sekolah-sekolah di luar negeri.</p>
+
+                    <div class="education-item">
+                        <h3>Universitas Tsinghua</h3>
+                        <img src="images/Tsinghua.jpg" alt="Universitas Tsinghua" class="content-img">
+                        <p>Tsinghua adalah universitas global yang dinamis, terkenal akan kualitas pengajaran dan penelitiannya yang tinggi, serta semangat komitmen sosialnya. Dengan dedikasi yang tak kenal lelah terhadap keunggulan dan inovasi, Tsinghua berkomitmen untuk menginspirasi para pemimpin global masa depan.
+                        Universitas ini merupakan pusat pembelajaran dan penemuan, serta membantu membuka jalan bagi penelitian dan inovasi di Tiongkok dan dunia.
+                        </p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>Universitas Peking</h3>
+                        <img src="images/Peking.jpg" alt="Universitas Peking" class="content-img">
+                        <p>Universitas Peking merupakan universitas komprehensif nasional pertama di Tiongkok dan otoritas pendidikan tertinggi pada saat itu. Sejak berdirinya Republik Rakyat Tiongkok pada tahun 1949, universitas ini telah berkembang menjadi universitas komprehensif dengan pendidikan fundamental dan penelitian di bidang humaniora dan sains. </p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <h3>Universitas Zhejiang</h3>
+                        <img src="images/Zhejiang.jpg" alt="Universitas Zhejiang" class="content-img">
+                        <p>Universitas Zhejiang adalah salah satu universitas terkemuka di Tiongkok, dikenal karena kekuatan akademik dan penelitian di berbagai bidang, termasuk ilmu pengetahuan, teknik, dan humaniora.
+                        Dengan tiga kualitas penting komprehensif yaitu, intensif penelitian, dan inovatif nyang akan mengubah kehidupan dan meningkatkan Tiongkok dan dunia
+                        </p>
+                    </div>
+                    <div class="education-item">
+                        <h3>Universitas Fudan</h3>
+                        <img src="images/Fudan.jpg" alt="Universitas Fudan" class="content-img">
+                        <p>Universitas Fudan bercita-cita menjadi universitas penelitian komprehensif bertaraf dunia yang tidak hanya unggul dalam keilmuan, tetapi juga memiliki tanggung jawab besar terhadap bangsa dan peradaban global. Secara konkret, komitmen ini diwujudkan melalui upaya mendidik talenta dengan karakter kuat dan visi internasional; melakukan inovasi ilmiah orisinal yang menjawab tantangan strategis;
+                         serta aktif berkontribusi pada pembangunan nasional China dan menjadi jembatan dalam pertukaran budaya dunia. 
+                         Motto "博学而笃志，切问而近思" yang menekankan pembelajaran mendalam, tekad kuat, dan refleksi kritis, menjadi jiwa dari cita-cita tersebut. Pada intinya, Fudan beraspirasi menjadi institusi akademik global yang berpijak pada akar lokal, melayani negaranya, dan berdampak bagi dunia.
+                        </p>
+                    </div>
+                    <div class="education-item">
+                        <h3>Universitas Shanghai Jiao Tong</h3>
+                        <img src="images/ShanghaiJiaoTong.jpg" alt="Universitas Shanghai Jiao Tong" class="content-img">
+                        <p>Universitas Jiao Tong Shanghai adalah salah satu institusi pendidikan tinggi terkemuka dengan sejarah dan reputasi terpanjang di dalam dan luar negeri. Universitas ini merupakan universitas kunci nasional yang berada langsung di bawah Kementerian Pendidikan dan dibangun bersama dengan Pemerintah Kota Shanghai. 
+                        Setelah 128 tahun upaya tanpa henti, Universitas Jiao Tong Shanghai telah menjadi universitas kelas satu di dalam negeri dan ternama di dunia, serta semakin menegaskan visi untuk membangun universitas kelas dunia yang "komprehensif, inovatif, dan internasional".
+                        </p>
+                       </div>
+                </div>
+
+                <!-- Beasiswa (duplikat struktur Teknologi) -->
+                <div id="beasiswa" class="tab-content">
+                    <h2>Informasi Beasiswa</h2>
+                    <p>Informasi tentang beasiswa untuk studi di Tiongkok, kesempatan pendanaan bagi pelajar lokal dan internasional.</p>
+
+                    <div class="tech-item">
+                        <h3>Beasiswa Pemerintah: <i>Chinese Government Scholarship</i></h3>
+                        <img src="images/Beasiswa Pemerintah.jpg" alt="Beasiswa Pemerintah" class="content-img">
+                        <p>Beasiswa CSC diberikan oleh  Dewan Beasiswa Tiongkok (CSC)  kepada mahasiswa internasional di universitas-universitas Tiongkok yang berafiliasi dengan  CSC .  Sistem aplikasi daring atau proses penerimaan Beasiswa CSC  dimulai dari Desember hingga April setiap tahun (umumnya). 
+                        Namun, batas waktu pendaftaran di universitas yang berbeda berbeda untuk  Beasiswa Tiongkok. Terdapat 274  universitas di Tiongkok yang menawarkan beasiswa bagi mahasiswa internasional  setiap tahun. Daftar universitas yang menerima beasiswa pemerintah Tiongkok  tersedia di bagian unduh. Program Studi Bahasa Mandarin di Tiongkok  juga tersedia dengan beasiswa. 
+                        Terdapat banyak universitas yang menawarkan  beasiswa Bahasa Mandarin di Tiongkok  dan  program MBBS di Tiongkok </p>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <h3>Beasiswa Universitas: <i>University Scholarships</i></h3>
+                        <img src="images/Beasiswa Universitas.jpg" alt="Beasiswa Universitas" class="content-img">
+                        <p>Banyak universitas juga menawarkan beasiswa berbasis prestasi akademik atau penelitian, 
+                        termasuk pembebasan biaya kuliah dan tunjangan hidup.</p>
+                    </div>
+                    
+                    <div class="tech-item">
+                        <h3><i>Confucius Institute Scholarship</i></h3>
+                        <img src="images/Confucius.jpg" alt="Confucius Institute Scholarship" class="content-img">
+                        <p>Beasiswa Konfusius, sebagai salah satu beasiswa Tiongkok, didirikan oleh Kantor Pusat Institut Konfusius/Hanban (selanjutnya disebut Hanban) untuk mendorong pengembangan bahasa Mandarin, budaya Mandarin, serta guru dan pelajar Mandarin dan Institut Konfusius. 
+                        Penerima Beasiswa Konfusius akan melanjutkan studi di universitas tuan rumah. Secara umum, terdapat 2 jenis Beasiswa Konfusius . Yang pertama adalah Beasiswa Institut Konfusius yang umum dikenal , yang mencakup Beasiswa Magister Pengajaran Bahasa Mandarin untuk Penutur Bahasa Asing (MTCSOL), Beasiswa Satu Tahun Akademik + MTCSOL , Beasiswa Satu Tahun Akademik + MTCSOL, 
+                        Beasiswa Sarjana Pengajaran Bahasa Mandarin untuk Penutur Bahasa Asing (BTCSOL), Beasiswa Satu Tahun Akademik , Beasiswa Satu Semester , dan Beasiswa Empat Minggu .</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 Website Budaya & Pendidikan Tiongkok. All rights reserved.</p>
+        </footer>
+    </div>
+</div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
